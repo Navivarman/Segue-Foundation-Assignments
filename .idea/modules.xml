@@ -3,7 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Day1-HospitalAppointmentDesk/Day1-HospitalAppointmentDesk.iml" filepath="$PROJECT_DIR$/Day1-HospitalAppointmentDesk/Day1-HospitalAppointmentDesk.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Day10/Day10.iml" filepath="$PROJECT_DIR$/Day10/Day10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Day10/Day10-RetailPriceChangeAudit.iml" filepath="$PROJECT_DIR$/Day10/Day10-RetailPriceChangeAudit.iml" />
       <module fileurl="file://$PROJECT_DIR$/Day2-InsuranceClaimProcessing/Day2-InsuranceClaimProcessing.iml" filepath="$PROJECT_DIR$/Day2-InsuranceClaimProcessing/Day2-InsuranceClaimProcessing.iml" />
       <module fileurl="file://$PROJECT_DIR$/Day5-BankBranchAccounts/Day5-BankBranchAccounts.iml" filepath="$PROJECT_DIR$/Day5-BankBranchAccounts/Day5-BankBranchAccounts.iml" />
       <module fileurl="file://$PROJECT_DIR$/Day6- RetailSalesReporting/Day6- RetailSalesReporting.iml" filepath="$PROJECT_DIR$/Day6- RetailSalesReporting/Day6- RetailSalesReporting.iml" />
