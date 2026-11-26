@@ -1,0 +1,26 @@
+Two major risks of triggers
+
+Risk 1: Hidden business logic
+
+Triggers execute automatically. Developers may update a table without knowing that additional SQL operations happen behind the scenes.
+For example, updating product_price automatically inserts a record into price_audit.
+This can make debugging and maintenance difficult.
+
+Risk 2: Cascading effects
+
+One trigger can modify another table, which may activate other triggers and create unexpected side effects.
+
+For example:
+- Product price update activates an audit trigger.
+- Audit-related logic modifies another table.
+- Additional business logic executes unexpectedly.
+MySQL does not permit a trigger to directly modify a table that is already being used by the statement that invoked it, so cascading trigger designs must be planned carefully.
+When is application code better than triggers?
+Application code is better when the business operation requires:
+- Complex validation across multiple services.
+- User permissions and role-based decisions.
+- External API calls or notifications.
+- Detailed error handling and workflow management.
+For example, when a retailer changes a product price, application code may need to check manager approval, validate a discount policy, notify the sales team, and then update the database.
+
+A trigger is suitable for automatic database-level validation and audit logging, but it is not ideal for managing the entire business workflow.
