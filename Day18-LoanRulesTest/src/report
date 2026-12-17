@@ -1,0 +1,57 @@
+# JaCoCo Code Coverage Report
+## Project: Loan Rules Test Suite
+
+### 1. Objective
+The objective of code coverage is to measure how much of the business logic is executed during JUnit 5 test execution.
+
+### 2. Tools Used
+- Java 17
+- JUnit 5
+- Maven
+- JaCoCo Code Coverage Tool
+
+### 3. Test Execution
+Command used:
+
+```bash
+mvn clean verify
+```
+
+This command compiles the project, executes JUnit test cases, and generates the JaCoCo coverage report.
+
+### 4. Coverage Metrics
+
+| Metric | Description |
+|---|---|
+| Instruction Coverage | Measures executed bytecode instructions. |
+| Branch Coverage | Measures tested decision paths. |
+| Line Coverage | Measures executed source code lines. |
+| Method Coverage | Measures executed methods. |
+| Class Coverage | Measures classes accessed by tests. |
+
+### 5. Coverage Target
+- Minimum required line coverage: 90%
+- Target package: `business`
+- Coverage tool: JaCoCo
+
+**Note:** The actual coverage percentage must be filled in after running the Maven tests.
+
+### 6. Report Location
+
+```text
+target/site/jacoco/index.html
+```
+
+### 7. Importance of Code Coverage
+- Identifies untested code.
+- Helps improve test quality.
+- Detects missing test scenarios.
+- Measures how effectively test cases execute business logic.
+
+### 8. Limitations
+- High coverage does not guarantee bug-free code.
+- Coverage does not verify every possible input.
+- Business requirements must be validated separately.
+
+### 9. Conclusion
+JUnit 5 and JaCoCo help evaluate the quality of the Loan Rules Test Suite. The coverage report identifies tested and untested business logic and helps ensure the project meets the minimum 90% line coverage requirement.
