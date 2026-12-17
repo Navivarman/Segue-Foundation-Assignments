@@ -1,0 +1,73 @@
+# Set 3 – Learner Progress Service (Short Notes)
+
+### 1. JDBC CRUD
+CRUD operations manage database records.
+- Create – INSERT
+- Read – SELECT
+- Update – UPDATE
+- Delete – DELETE
+
+**PreparedStatement:** Executes parameterized SQL queries and prevents SQL injection.
+
+### 2. DAO Pattern
+DAO (Data Access Object) separates database logic from business logic.
+
+### 3. MySQL View
+A View is a virtual table created using an SQL query.
+
+```sql
+CREATE VIEW vw_learner_progress AS
+SELECT * FROM learners;
+```
+
+### 4. Java Record
+A record is used to store immutable data with less boilerplate code.
+
+### 5. Batch Processing
+Executes multiple SQL operations together.
+
+- `addBatch()` – Adds operations.
+- `executeBatch()` – Executes batch operations.
+
+**Benefit:** Reduces database communication and improves bulk processing performance.
+
+### 6. Multithreading
+Allows multiple tasks to execute concurrently.
+
+- **Callable:** Executes a task and returns a result.
+- **Future:** Retrieves the asynchronous result.
+- **ExecutorService:** Manages multiple threads using a thread pool.
+
+### 7. Exception Handling
+Handles database and execution errors.
+
+- SQLException – Database error.
+- TimeoutException – Task timeout.
+- ExecutionException – Task execution failure.
+- InterruptedException – Thread interruption.
+
+**Retry:** Re-executes an operation after a temporary failure.
+
+### 8. Connection Pooling
+Maintains reusable database connections to reduce connection creation overhead.
+
+**HikariCP:** Popular Java connection pooling library.
+
+### 9. Transaction Management
+- `setAutoCommit(false)` – Starts manual transaction management.
+- `commit()` – Saves changes.
+- `rollback()` – Reverses uncommitted changes.
+
+### 10. Performance Measurement
+
+```java
+long start = System.nanoTime();
+
+// Execute operation
+
+long end = System.nanoTime();
+System.out.println((end - start) / 1_000_000 + " ms");
+```
+
+### Key Takeaways
+JDBC, DAO, PreparedStatement, MySQL Views, Batch Processing, Callable, Future, ExecutorService, Exception Handling and Connection Pooling.
