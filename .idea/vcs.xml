@@ -2,5 +2,7 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Day20- PaymentsServiceRepository" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Day20- PaymentsServiceRepository/Retail-Pricing-Engine" vcs="Git" />
   </component>
 </project>
