@@ -1,0 +1,102 @@
+# **Set 2 – Responsible Use: Confidential Information**
+
+**Business Scenario:** A developer pasted a customer table containing real email addresses and an API key into a public AI tool to get faster technical assistance.
+
+## **1. Responsible-Use Principle Violations**
+
+| Principle             | Violation                                           | Risk                                      |
+| --------------------- | --------------------------------------------------- | ----------------------------------------- |
+| Confidentiality       | Shared confidential customer information            | Data leakage                              |
+| Privacy               | Exposed real customer email addresses               | Privacy violation                         |
+| Security              | Shared an API key                                   | Unauthorized system access                |
+| Intellectual Property | Shared potentially proprietary client data and code | Loss of control over business information |
+
+## **2. Immediate Actions to Take**
+
+1. **Notify the team:** Immediately inform the project manager, technical lead and security team.
+2. **Rotate API key:** Revoke the exposed API key and generate a new secure key.
+3. **Remove exposed data:** Delete the shared conversation if possible and request removal from the AI provider.
+4. **Check access logs:** Verify whether the exposed API key was misused.
+5. **Report the incident:** Follow the organization's security incident reporting process.
+6. **Inform affected stakeholders:** Follow the company's privacy and incident-response procedures.
+
+## **3. Corrected Developer Request**
+
+Instead of sharing real customer information and API keys, the developer should use anonymized sample data.
+
+**Unsafe request:**
+
+"Here is my real customer table and API key. Help me write a Java program to retrieve customer details."
+
+**Safe request:**
+
+I am developing a Java application that retrieves customer details from a MySQL database using JDBC.
+
+I am facing an issue while fetching customer records from the database.
+
+Here is my sample table structure:
+
+Table: Customer
+
+- customer_id (INT, PRIMARY KEY)
+- customer_name (VARCHAR)
+- email (VARCHAR)
+- phone_number (VARCHAR)
+
+Sample data:
+
+- 101, UserA, [usera@example.com](mailto:usera@example.com), 9000000001
+- 102, UserB, [userb@example.com](mailto:userb@example.com), 9000000002
+
+Please help me write a Java JDBC program to retrieve customer records using PreparedStatement.
+
+Use placeholder credentials instead of real database passwords or API keys and explain the implementation step by step.
+
+## **4. Five Do's and Five Don'ts of GenAI on Client Projects**
+
+### DO's
+
+1. Use anonymized or synthetic customer data.
+2. Follow company AI usage policies.
+3. Verify AI-generated code before implementation.
+4. Use approved AI tools for client projects.
+5. Get human approval before deploying AI-generated changes.
+
+### DON'Ts
+
+1. Don't share customer personal information.
+2. Don't paste API keys, passwords or access tokens.
+3. Don't upload confidential client documents to public AI tools.
+4. Don't blindly trust AI-generated answers or code.
+5. Don't deploy AI-generated code without testing and approval.
+
+## **5. Why Are Human Accountability and Approval Required?**
+
+AI tools can generate incorrect code, insecure solutions and misleading information.
+
+Human review is necessary to:
+
+- Verify the correctness of AI-generated output.
+- Ensure security and privacy compliance.
+- Identify errors and potential vulnerabilities.
+- Protect confidential client information.
+- Take responsibility for final decisions and deployments.
+
+**AI can assist developers, but humans remain accountable for the final output.**
+
+## **Incident Note**
+
+| Field            | Details                                               |
+| ---------------- | ----------------------------------------------------- |
+| Incident         | Confidential information shared with a public AI tool |
+| Data exposed     | Real customer email addresses and API key             |
+| Severity         | Requires immediate security assessment                |
+| Immediate action | Notify security team and revoke API key               |
+| Prevention       | Use anonymized data and approved AI tools             |
+| Responsibility   | Developer, project team and security team             |
+
+### **Conclusion**
+
+Responsible GenAI usage is essential in client projects. Developers must protect confidential information, follow security policies, verify AI-generated outputs and obtain human approval before implementation.
+
+**Key principle: Never share sensitive information with public AI tools. Use AI responsibly, securely and ethically.**
