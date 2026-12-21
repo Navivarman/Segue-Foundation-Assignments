@@ -1,0 +1,35 @@
+# Agentic SDLC – Add a Discount Rule to Checkout
+
+**Business Requirement:** Implement a "Buy Two, Get 10% Off" discount rule in an existing Java checkout service.
+
+### 1. Requirement Understanding
+The AI agent analyzes the requirement and understands that customers who purchase two or more eligible products should receive a 10% discount. It checks the existing Java checkout code and identifies where the discount logic needs to be added.
+
+### 2. Tools Used by the Agent
+The agent interacts with different development tools:
+- **Git Repository:** Reads existing code and creates feature branches.
+- **Test Runner:** Executes unit tests and integration tests.
+- **Issue Tracker:** Reads requirements and tracks development tasks.
+- **Code Editor:** Generates and modifies Java code.
+- **Documentation Tool:** Updates technical documentation.
+
+Reading files and viewing test results are read-only actions. Modifying code, committing changes, pushing branches and creating pull requests require appropriate authorization.
+
+### 3. Human-in-the-Loop Checkpoints
+Human approval is required at important stages:
+- **Product Owner:** Validates the business requirement.
+- **Technical Lead:** Approves the implementation plan.
+- **Senior Developer:** Reviews the generated Java code.
+- **Team Lead:** Approves the pull request.
+- **Release Manager:** Approves the final release.
+
+### 4. Three Safety Guardrails
+1. **No direct commits to main:** The agent must create a separate feature branch and submit a pull request.
+2. **No production data access:** The agent must use only sample or test data.
+3. **Mandatory testing:** The agent must execute the required tests and ensure they pass before submitting the changes for review.
+
+### 5. AI Agent vs Simple Chatbot
+A simple chatbot only provides suggestions or generates code snippets based on user instructions. An AI agent can understand requirements, analyze the existing repository, modify Java files, execute tests, identify errors, fix issues and prepare a pull request using development tools.
+
+### Conclusion
+Agentic SDLC combines AI agents, development tools and human approvals to automate software development activities. It improves development efficiency while maintaining code quality, security and human control throughout the software development lifecycle.
